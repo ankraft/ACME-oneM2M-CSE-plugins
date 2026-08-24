@@ -23,7 +23,7 @@ class PushoverTriggerRequestHandler(Service):
 		This is a Pushover notification handler for TriggerRequest functionality. It sends notifications via the Pushover API
 		to the assigned Pushover user or group key of the TriggerRequest resource. 
 
-		The plugin can be configured via the *acme.ini* configuration file with the following settings:
+		The plugin can be configured via the *acme.ini* configuration file. Add the following settings:
 
 			::
 
@@ -33,7 +33,7 @@ class PushoverTriggerRequestHandler(Service):
 			domain=<Domain for validating M2M-EXT-ID values, default: notification.example.com>
 		
 		These are only the default values. Individuel TriggerRequest resources can override these
-		settings by providing the following labels in the TriggerRequest resource:
+		settings by providing the following labels in the *label* attribute of the TriggerRequest resource:
 
 			- *userKey* : The Pushover user or group key to send the notification to.
 			- *appToken* : The Pushover application token to use for sending the notification.
@@ -97,11 +97,12 @@ class PushoverTriggerRequestHandler(Service):
 
 
 	@endpoint('sendTriggerRequest')
-	def sendTriggerRequest(self, tgr: TGR) -> None:
+	def sendTriggerRequest(self, tgr: TGR, replace: bool = False, ) -> None:
 		""" Send a TriggerRequest to the assigned NSE handler.
 
 			Args:
 				tgr: The TriggerRequest to send.
+				replace: Whether to replace an existing TriggerRequest.
 		"""
 		L.isDebug and L.logDebug(f'Send Pushover notification for TriggerRequest {tgr.ri}')
 		try:
@@ -143,11 +144,12 @@ class PushoverTriggerRequestHandler(Service):
 	
 
 	@endpoint('terminateTriggerRequest')
-	def terminateTriggerRequest(self, tgr: TGR) -> None:
+	def terminateTriggerRequest(self, tgr: TGR, replace: bool = False) -> None:
 		""" Terminate a TriggerRequest.
 
 			Args:
 				tgr: The TriggerRequest to terminate.
+				replace: Whether to replace an existing TriggerRequest.
 		"""
 		# Not much to do here for Pushover. """
 		return
