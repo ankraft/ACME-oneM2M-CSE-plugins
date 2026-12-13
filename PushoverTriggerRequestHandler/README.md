@@ -1,6 +1,6 @@
 ---
 name: PushoverTriggerRequestHandler
-version: 1.0.0
+version: 1.1.0
 type: requestHandler
 acmecseVersion: ">2026.05"
 author: Andreas Kraft
@@ -17,10 +17,10 @@ Copy `PushoverTriggerRequestHandler.py` into your ACME CSE's **external** plugin
 
 ## Configuration
 
-Add a `[TriggerHandler.pushover]` section to your `acme.ini`:
+Add a `[plugin.triggerHandler.pushover]` section to your `acme.ini`:
 
 ```ini
-[TriggerHandler.pushover]
+[plugin.triggerHandler.pushover]
 userKey=<Pushover user or group key>
 appToken=<Pushover application token>
 domain=<Domain for validating M2M-EXT-ID values, default: notification.example.com>
@@ -32,8 +32,8 @@ domain=<Domain for validating M2M-EXT-ID values, default: notification.example.c
 
 | Label | Description | Default |
 |-------|-------------|---------|
-| `userKey` | Pushover user or group key | value from `[TriggerHandler.pushover]` |
-| `appToken` | Pushover application token | value from `[TriggerHandler.pushover]` |
+| `userKey` | Pushover user or group key | value from `[plugin.triggerHandler.pushover]` |
+| `appToken` | Pushover application token | value from `[plugin.triggerHandler.pushover]` |
 | `message` | Notification message text | derived from the `<TriggerRequest>`'s trigger purpose |
 | `title` | Notification title | `TriggerRequest` |
 

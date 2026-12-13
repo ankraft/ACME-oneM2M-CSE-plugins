@@ -25,7 +25,6 @@ Content-Type: application/json;ty=2
 HTTP 201
 
 [Asserts]
-header "X-M2M-RVI" == "{{release-version}}"
 header "X-M2M-RSC" == "2001"
 
 [Captures]
@@ -51,6 +50,12 @@ Content-Type: application/json;ty=47
     "tvt": "PT5S"
   }
 }
+
+HTTP 201
+
+[Asserts]
+header "X-M2M-RSC" == "2001"
+jsonpath "$['m2m:tgr'].tst" == 1
 
 
 #

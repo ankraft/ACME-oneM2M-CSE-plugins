@@ -27,7 +27,7 @@ class PushoverTriggerRequestHandler(Service):
 
 			::
 
-			[TriggerHandler.pushover]
+			[plugin.triggerHandler.pushover]
 			userKey=<Pushover user or group key>
 			appToken=<Pushover application token>
 			domain=<Domain for validating M2M-EXT-ID values, default: notification.example.com>
@@ -53,7 +53,7 @@ class PushoverTriggerRequestHandler(Service):
 	}
 	""" Internal dictionary to map TriggerPurpose values to default messages for Pushover notifications. """
 
-	_configSection = 'TriggerHandler.pushover'
+	_configSection = 'plugin.triggerHandler.pushover'
 	""" Configuration section for the PushoverTriggerRequestHandler plugin.
 	"""
 
