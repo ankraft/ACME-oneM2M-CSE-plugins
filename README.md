@@ -8,7 +8,9 @@ Each subfolder in this repository is a self-contained plugin — a request handl
 
 | Name | Type | Description | License |
 |------|------|--------------|---------|
+| [AdmissionControl](AdmissionControl/) | other | Refuses requests while the CSE's system state is critical, e.g. while the storage is running low | BSD-3-Clause |
 | [PushoverTriggerRequestHandler](PushoverTriggerRequestHandler/) | requestHandler | Sends `TriggerRequest` notifications via [Pushover](https://pushover.net) | BSD-3-Clause |
+| [StorageMonitor](StorageMonitor/) | other | Monitors the free space of the CSE's volumes and raises an event when it runs low | BSD-3-Clause |
 ## Structure
 
 Every plugin lives in its own top-level folder, named after the plugin itself:
