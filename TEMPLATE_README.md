@@ -4,6 +4,7 @@ version: 1.0.0
 type: requestHandler   # requestHandler | protocolBinding | storageBackend | notificationHandler | scriptExtension | other
 acmecseVersion: ">=2026.05"
 author: yourName
+assistedBy: toolName   # optional: AI tool(s) that assisted in developing the plugin, e.g. "Claude (Anthropic)". Omit if none.
 license: MIT   # must match the LICENSE file in this folder
 ---
 

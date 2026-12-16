@@ -4,6 +4,7 @@ version: 1.0.0
 type: other
 acmecseVersion: ">2026.05"
 author: Andreas Kraft
+assistedBy: Claude (Anthropic)
 license: BSD-3-Clause
 ---
 
@@ -110,3 +111,4 @@ To see the event and the log messages without filling up a disk, set the thresho
 
 - Only the volumes of the CSE's own directories are monitored. With a PostgreSQL database, the database's storage is not monitored.
 - The plugin only reports. To refuse requests while the storage is low, also install the [AdmissionControl](../AdmissionControl/) plugin, which listens to the `storageLevelChanged` event.
+- This plugin was developed with the assistance of Claude (Anthropic).

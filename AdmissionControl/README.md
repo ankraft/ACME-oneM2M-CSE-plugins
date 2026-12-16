@@ -4,6 +4,7 @@ version: 1.0.0
 type: other
 acmecseVersion: ">2026.05"
 author: Andreas Kraft
+assistedBy: Claude (Anthropic)
 license: BSD-3-Clause
 ---
 
@@ -111,3 +112,4 @@ hurl --test --variables-file hurl.vars checkAdmissionControl.hurl
 
 - The plugin only sees requests that the CSE's dispatcher processes, i.e. requests from AEs and other CSEs. Internal writes (e.g. from CSE services, statistics, logging, or database backups) and requests to the management interface are not refused. The plugin therefore slows down filling up the storage, but cannot fully prevent it.
 - Requests that are forwarded to other CSEs (transit requests) are not refused, because they don't store data locally.
+- This plugin was developed with the assistance of Claude (Anthropic).

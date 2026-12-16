@@ -4,6 +4,7 @@ version: 1.1.0
 type: requestHandler
 acmecseVersion: ">2026.05"
 author: Andreas Kraft
+assistedBy: Claude (Anthropic)
 license: BSD-3-Clause
 ---
 
@@ -60,3 +61,5 @@ hurl --variables-file hurl.vars sendTriggerNotification.hurl
 ## Notes
 
 Requires a valid Pushover account, application token, and user/group key. See [pushover.net](https://pushover.net) to obtain these.
+
+This plugin was developed with the assistance of Claude (Anthropic).
